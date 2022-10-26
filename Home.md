@@ -1,11 +1,11 @@
 # What is Spring
 
-**Spring is a dependency injection framework to make java application loosely coupled.**
+>1. `Spring` is a dependency injection framework to make java application loosely coupled.
+>2. `Loosely coupled`  Loose coupling is an approach to interconnecting the components in a system or network so that those components, also called elements, depend on each other to the least extent practicable
+> 3. Spring framework makes the easy development of JEE application 
 
-```Java
-class Main{
-public static void main(String args[]){
-System.out.println("Hello world");
-}
-}
-```
+##  _**Dependency Injection**_
+
+Dependency Injection is the main functionality provided by [Spring](https://www.geeksforgeeks.org/introduction-to-spring-framework/) IOC(Inversion of Control). The [Spring](https://www.geeksforgeeks.org/introduction-to-spring-framework/)-Core module is responsible for injecting dependencies through either Constructor or Setter methods. The design principle of Inversion of Control emphasizes keeping the Java classes independent of each other and the container frees them from object creation and maintenance. These classes, managed by Spring, must adhere to the standard definition of Java-Bean. Dependency Injection in [Spring](https://www.geeksforgeeks.org/introduction-to-spring-framework/) also ensures loose-coupling between the classes
+Suppose class One needs the object of class Two to instantiate or operate a method, then class One is said to be dependent on class Two. Now though it might appear okay to depend a module on the other but, in the real world, this could lead to a lot of problems, including system failure. Hence such dependencies need to be avoided.
+[Spring](https://www.geeksforgeeks.org/introduction-to-spring-framework/) IOC resolves such dependencies with Dependency Injection, which makes the code easier to test and reuse. [Loose coupling](https://www.geeksforgeeks.org/coupling-in-java/) between classes can be possible by defining [interfaces](https://www.geeksforgeeks.org/interfaces-in-java/) for common functionality and the injector will instantiate the objects of required implementation. The task of instantiating objects is done by the container according to the configurations specified by the developer
