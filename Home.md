@@ -1,6 +1,6 @@
-# Welcome to the spring_framework wiki!
+# What is Spring
 
-**we are going to create a first java hello world program**
+**Spring is a dependency injection framework to make java application loosely coupled.**
 
 ```Java
 class Main{
