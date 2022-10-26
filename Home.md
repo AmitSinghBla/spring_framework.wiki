@@ -3,7 +3,7 @@
 **we are going to create a first java hello world program**
 
 ```Java
-class Test{
+class Main{
 public static void main(String args[]){
 System.out.println("Hello world");
 }
